@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>حزم مخصصة</title>
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#f4f7f6;
+}
+/* ===== Navbar مثل الكود الأول ===== */
+header{
+background:#2c3e50;
+padding:10px 5%;
+position:sticky;
+top:0;
+z-index:1000;
+}
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+}
+.logo{
+display:flex;
+align-items:center;
+color:#fff;
+text-decoration:none;
+font-weight:bold;
+}
+.logo img{
+width:45px;
+margin-left:10px;
+}
+nav ul{
+list-style:none;
+display:flex;
+flex:1;
+justify-content:center;
+padding:0;
+margin:0;
+flex-wrap:wrap;
+}
+nav ul li{
+margin:0 8px;
+}
+nav ul li a{
+color:#fff;
+text-decoration:none;
+font-size:14px;
+}
+nav ul li a:hover{
+color:#e67e22;
+}
+/* ===== باقي التصميم بدون تغيير ===== */
+h1,h2,p{
+text-align:center;
+margin:10px 0;
+}
+.container{
+max-width:450px;
+margin:20px auto;
+background:#fff;
+padding:20px;
+border-radius:8px;
+}
+.section{
+margin-bottom:15px;
+}
+.section h2{
+border-bottom:1px solid #ddd;
+padding-bottom:5px;
+}
+.option{
+margin:5px 0;
+}
+input,textarea{
+width:100%;
+padding:8px;
+margin-top:5px;
+}
+.row{
+display:flex;
+gap:10px;
+}
+.row .option{
+flex:1;
+}
+button{
+width:100%;
+padding:10px;
+background:#e67e22;
+color:#fff;
+border:none;
+margin-top:10px;
+cursor:pointer;
+}
+button:hover{
+background:#d35400;
+}
+.price{
+text-align:center;
+margin-top:10px;
+font-weight:bold;
+}
+footer{
+background:#2c3e50;
+color:#fff;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+</style>
+</head>
+<body>
+<header>
+<nav>
+<a href="index.html" class="logo">
+<img src="images/الشعار.jpg">
+<span>لوفينغ هومز</span>
+</a>
+<ul>
+<li><a href="index.html">الصفحة الرئيسية</a></li>
+<li><a href="rooms.html">الغرف والمرافق</a></li>
+<li><a href="spa.html">الحلاقة والمنتجع</a></li>
+<li><a href="vet.html">الخدمات البيطرية</a></li>
+<li><a href="outdoor.html">الأنشطة الخارجية</a></li>
+<li><a href="packages.html">الحزم المقدمة</a></li>
+<li><a href="custom.html">حزم مخصصة</a></li>
+<li><a href="contact.html">الاتصال والمساعدة</a></li>
+</ul>
+</nav>
+</header>
+<h1>صمم حزمة</h1>
+<p>اختار الخدمات المناسبة لك</p>
+<div class="container">
+<form id="f">
+<div class="section">
+<h2>المعلومات</h2>
+<input type="text" placeholder="اسمك">
+</div>
+<div class="section">
+<h2>نوع الغرفة</h2>
+<div class="option">
+<input type="radio" name="room" value="80"> عادي
+</div>
+<div class="option">
+<input type="radio" name="room" value="150"> جناح
+</div>
+</div>
+<div class="section">
+<h2>الأكل</h2>
+<div class="option">
+<input type="checkbox" value="20"> وجبة
+</div>
+<div class="option">
+<input type="checkbox" value="10"> سناك
+</div>
+</div>
+<div class="section">
+<h2>خدمات</h2>
+<div class="row">
+<div class="option"><input type="checkbox" value="30"> حمام</div>
+<div class="option"><input type="checkbox" value="15"> قص أظافر</div>
+</div>
+<div class="row">
+<div class="option"><input type="checkbox" value="100"> تدريب</div>
+<div class="option"><input type="checkbox" value="40"> كاميرا</div>
+</div>
+</div>
+<div class="section">
+<h2>ملاحظات</h2>
+<textarea></textarea>
+</div>
+<button type="button" onclick="calc()">احسب السعر</button>
+<button type="submit">إرسال</button>
+<p class="price" id="price">السعر: 0</p>
+</form>
+</div>
+<footer>
+© 2026 لوفينغ هومز
+<a href="https://www.facebook.com" target="_blank">فيسبوك</a> 
+<a href="https://www.instagram.com" target="_blank">إنستغرام</a> 
+<a href="https://wa.me/966500000000" target="_blank">واتساب</a> 
+<a href="mailto:info@lovinghomes.com">البريد</a>
+</div>
+</footer>
+<script>
+function calc(){
+let total=0;
+document.querySelectorAll("input:checked").forEach(el=>{
+total += Number(el.value)||0;
+});
+document.getElementById("price").innerText="السعر: "+total;
+}
+document.getElementById("f").onsubmit=function(e){
+e.preventDefault();
+alert("تم الإرسال");
+}
+</script>
+</body>
+</html>

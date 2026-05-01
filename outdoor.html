@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الأنشطة الخارجية | لوفينغ هومز</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+:root{
+--لون-أساسي:#2c3e50;
+--لون-ثانوي:#e67e22;
+--خلفية:#f4f7f6;
+--أبيض:#fff;
+}
+body{
+font-family:'Segoe UI',Tahoma,Verdana,sans-serif;
+margin:0;
+background:var(--خلفية);
+color:#333;
+}
+/* الهيدر */
+header{
+background:var(--لون-أساسي);
+padding:15px 5%;
+position:sticky;
+top:0;
+}
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+/* الشعار */
+.الشعار{
+color:var(--أبيض);
+font-size:22px;
+font-weight:bold;
+text-decoration:none;
+display:flex;
+align-items:center;
+}
+.الشعار img{
+height:50px;
+margin-left:10px;
+border-radius:8px;
+}
+/* القائمة */
+nav ul{
+list-style:none;
+display:flex;
+margin:0;
+padding:0;
+flex:1;
+justify-content:center;
+}
+nav ul li{margin:0 10px;}
+nav ul li a{
+color:var(--أبيض);
+text-decoration:none;
+font-size:14px;
+}
+/* المحتوى */
+.قسم-المحتوى{
+margin-top:30px;
+padding:0 10%;
+}
+/* البطاقات */
+.بطاقة-نشاط{
+background:#fff;
+display:flex;
+margin-bottom:25px;
+border-radius:10px;
+overflow:hidden;
+}
+.صورة-نشاط{
+width:45%;
+height:300px;
+object-fit:cover;
+}
+.معلومات-نشاط{
+padding:20px;
+}
+/* زر الحجز */
+.قسم-الحجز{
+text-align:center;
+margin:30px 0;
+}
+.زر-حجز{
+background:var(--لون-ثانوي);
+color:#fff;
+text-decoration:none;
+padding:10px 20px;
+border-radius:5px;
+}
+/* الفوتر */
+footer{
+background:var(--لون-أساسي);
+color:#fff;
+text-align:center;
+padding:15px;
+}
+.روابط-التواصل a{
+color:#fff;
+text-decoration:none;
+margin:0 6px;
+}
+</style>
+</head>
+<body>
+<header>
+<nav>
+<a href="index.html" class="الشعار">
+<img src="images/الشعار.jpg"> لوفينغ هومز
+</a>
+<ul>
+<li><a href="index.html">الصفحة الرئيسية</a></li>
+<li><a href="rooms.html">الغرف والمرافق</a></li>
+<li><a href="spa.html">الحلاقة والمنتجع</a></li>
+<li><a href="vet.html">الخدمات البيطرية</a></li>
+<li><a href="outdoor.html">الأنشطة الخارجية</a></li>
+<li><a href="packages.html" style="color:var(--لون-ثانوي);">الحزم المقدمة</a></li>
+<li><a href="custom.html">حزم مخصصة</a></li>
+<li><a href="contact.html">الاتصال والمساعدة</a></li>
+</ul>
+</nav>
+</header>
+<section class="قسم-المحتوى">
+<div class="بطاقة-نشاط">
+<img class="صورة-نشاط" src="https://images.unsplash.com/photo-1534361960057-19889db9621e">
+<div class="معلومات-نشاط">
+<h2>ساحات اللعب الجماعي</h2>
+<p>مساحات مفتوحة للعب تحت إشراف متخصصين.</p>
+</div>
+</div>
+<div class="بطاقة-نشاط">
+<img class="صورة-نشاط" src="https://images.unsplash.com/photo-1581888227599-779811939961">
+<div class="معلومات-نشاط">
+<h2>مسارات الرشاقة</h2>
+<p>أنفاق وحواجز لتنشيط الحركة.</p>
+</div>
+</div>
+<div class="بطاقة-نشاط">
+<img class="صورة-نشاط" src="images/استرخاء الطبيعه.jpg">
+<div class="معلومات-نشاط">
+<h2>وقت الطبيعة</h2>
+<p>مناطق هادئة للاسترخاء.</p>
+<audio controls style="width:100%;margin-top:10px;">
+<source src="audes/صوت طبيعه.mp3">
+</audio>
+</div>
+</div>
+<div class="قسم-الحجز">
+<a href="Heading.html" class="زر-حجز">احجز الآن</a>
+</div>
+</section>
+<footer>
+<div class="روابط-التواصل">
+<a href="https://www.facebook.com">فيسبوك</a> |
+<a href="https://www.instagram.com">إنستغرام</a> |
+<a href="https://wa.me/966500000000">واتساب</a>
+</div>
+<div>© 2026 فندق لوفينغ هومز للكلاب</div>
+</footer>
+</body>
+</html>

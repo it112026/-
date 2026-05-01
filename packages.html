@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الحزم المقدمة | لوفينغ هومز</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+:root{
+--لون-أساسي:#2c3e50;
+--لون-ثانوي:#e67e22;
+--خلفية:#f4f7f6;
+--أبيض:#fff;
+}
+body{
+font-family:'Segoe UI',Tahoma,Verdana,sans-serif;
+margin:0;
+background:var(--خلفية);
+color:#333;
+}
+header{
+background:var(--لون-أساسي);
+padding:15px 5%;
+position:sticky;
+top:0;
+}
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+.الشعار{
+color:#fff;
+font-size:20px;
+text-decoration:none;
+display:flex;
+align-items:center;
+}
+.الشعار img{
+height:45px;
+margin-left:10px;
+}
+nav ul{
+list-style:none;
+display:flex;
+margin:0;
+padding:0;
+flex:1;
+justify-content:center;
+}
+nav li{margin:0 10px}
+nav a{
+color:#fff;
+text-decoration:none;
+font-size:14px;
+}
+.رأس-الحزم{
+text-align:center;
+padding:30px 0;
+}
+.حاوية-الحزم{
+padding:20px;
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+.بطاقة-حزمة{
+background:#fff;
+width:280px;
+padding:20px;
+text-align:center;
+border:1px solid #ddd;
+}
+.السعر{
+font-size:22px;
+margin:10px 0;
+}
+.قائمة-المميزات{
+list-style:none;
+padding:0;
+text-align:right;
+}
+.قائمة-المميزات li{
+margin:5px 0;
+}
+.زر-اختيار{
+background:var(--لون-ثانوي);
+color:#fff;
+padding:8px 15px;
+text-decoration:none;
+display:inline-block;
+}
+.نموذج-الحجز{
+display:none;
+background:#fff;
+padding:20px;
+max-width:400px;
+margin:20px auto;
+border:1px solid #ddd;
+}
+.نموذج-الحجز input{
+width:100%;
+margin:5px 0;
+padding:8px;
+}
+footer{
+background:var(--لون-أساسي);
+color:#fff;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+.روابط-التواصل a{
+color:#fff;
+text-decoration:none;
+margin:0 5px;
+}
+</style>
+</head>
+<body>
+<header>
+<nav>
+<a href="index.html" class="الشعار">
+<img src="images/الشعار.jpg"> لوفينغ هومز
+</a>
+<ul>
+<li><a href="index.html">الصفحة الرئيسية</a></li>
+<li><a href="rooms.html">الغرف والمرافق</a></li>
+<li><a href="spa.html">الحلاقة والمنتجع</a></li>
+<li><a href="vet.html">الخدمات البيطرية</a></li>
+<li><a href="outdoor.html">الأنشطة الخارجية</a></li>
+<li><a href="packages.html">الحزم المقدمة</a></li>
+<li><a href="custom.html">حزم مخصصة</a></li>
+<li><a href="contact.html">الاتصال والمساعدة</a></li>
+</ul>
+</nav>
+</header>
+<section class="رأس-الحزم">
+<h1>حزم الإقامة</h1>
+<p>اختر ما يناسب أليفك</p>
+</section>
+<main class="حاوية-الحزم">
+<div class="بطاقة-حزمة">
+<h2>الأساسية</h2>
+<div class="السعر">150 يومياً</div>
+<ul class="قائمة-المميزات">
+<li>غرفة إقامة</li>
+<li>وجبتين</li>
+<li>لعب خارجي</li>
+<li>تقرير يومي</li>
+</ul>
+<a href="#" onclick="openForm('الأساسية')" class="زر-اختيار">احجز</a>
+</div>
+<div class="بطاقة-حزمة">
+<h2>المتقدمة</h2>
+<div class="السعر">250 يومياً</div>
+<ul class="قائمة-المميزات">
+<li>جناح مريح</li>
+<li>3 وجبات</li>
+<li>جلسة حلاقة</li>
+<li>صور دورية</li>
+</ul>
+<a href="#" onclick="openForm('المتقدمة')" class="زر-اختيار">احجز</a>
+</div>
+<div class="بطاقة-حزمة">
+<h2>الملكية</h2>
+<div class="السعر">400 يومياً</div>
+<ul class="قائمة-المميزات">
+<li>جناح خاص</li>
+<li>طعام مخصص</li>
+<li>تدريب خاص</li>
+<li>بث مباشر</li>
+</ul>
+<a href="#" onclick="openForm('الملكية')" class="زر-اختيار">احجز</a>
+</div>
+</main>
+<div class="نموذج-الحجز" id="bookingForm">
+<h2>نموذج الحجز</h2>
+<form>
+<input type="text" placeholder="اسم المالك">
+<input type="text" placeholder="اسم الكلب">
+<input type="text" id="selectedPackage" readonly>
+<input type="date">
+<input type="tel" placeholder="07XXXXXXXX">
+<button type="button" onclick="alert('تم الحجز')">إرسال</button>
+</form>
+</div>
+<footer>
+<div class="روابط-التواصل">
+<a href="https://www.facebook.com">فيسبوك</a> |
+<a href="https://www.instagram.com">إنستغرام</a> |
+<a href="https://wa.me/966500000000">واتساب</a>
+</div>
+<div>© 2026 فندق لوفينغ هومز للكلاب</div>
+</footer>
+<script>
+function openForm(p){
+document.getElementById("bookingForm").style.display="block";
+document.getElementById("selectedPackage").value=p;
+}
+</script>
+</body>
+</html>

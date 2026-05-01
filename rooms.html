@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الغرف والمرافق | لوفينغ هومز</title>
+
+<style>
+:root {
+--primary-color: #2c3e50;
+--secondary-color: #e67e22;
+--light-bg: #f4f7f6;
+--white: #ffffff;
+}
+
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+margin: 0;
+background-color: var(--light-bg);
+color: #333;
+line-height: 1.6;
+font-size: 16px;
+}
+
+/* ===== Header (صغير جداً) ===== */
+header {
+background-color: var(--primary-color);
+padding: 4px 5%;
+position: sticky;
+top: 0;
+z-index: 1000;
+}
+
+nav {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.logo {
+display: flex;
+align-items: center;
+color: var(--white);
+text-decoration: none;
+font-size: 14px;
+}
+
+.logo img {
+width: 35px;
+margin-left: 8px;
+}
+
+nav ul {
+list-style: none;
+display: flex;
+flex: 1;
+justify-content: center;
+padding: 0;
+margin: 0;
+}
+
+nav ul li {
+margin: 0 6px;
+}
+
+nav ul li a {
+color: var(--white);
+text-decoration: none;
+font-size: 12px;
+}
+
+nav ul li a:hover {
+color: var(--secondary-color);
+}
+
+/* ===== Page Title ===== */
+.page-title {
+background-color: var(--primary-color);
+color: white;
+text-align: center;
+padding: 40px;
+}
+
+/* ===== Content ===== */
+.content {
+padding: 30px;
+}
+
+.card {
+background: white;
+display: flex;
+margin-bottom: 20px;
+}
+
+.card img {
+width: 40%;
+}
+
+.card-info {
+padding: 20px;
+width: 60%;
+}
+
+.tag {
+background: var(--secondary-color);
+color: white;
+padding: 5px;
+}
+
+/* ===== Booking ===== */
+.booking {
+text-align: center;
+margin: 40px;
+}
+
+.booking a {
+background-color: var(--secondary-color);
+color: white;
+padding: 15px 40px;
+text-decoration: none;
+border-radius: 30px;
+}
+
+/* ===== Text Controls ===== */
+.text-controls {
+position: fixed;
+top: 80px;
+right: 20px;
+z-index: 9999;
+display: flex;
+flex-direction: column;
+}
+
+.text-controls button {
+margin-bottom: 10px;
+padding: 10px 15px;
+font-size: 14px;
+background-color: var(--secondary-color);
+color: white;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+}
+
+/* ===== Footer ===== */
+footer {
+background-color: var(--primary-color);
+color: white;
+text-align: center;
+padding: 20px;
+}
+
+.footer-links a {
+color: white;
+text-decoration: none;
+margin: 0 5px;
+}
+</style>
+</head>
+<body>
+<div class="text-controls">
+<button onclick="increaseText()">تكبير النص</button>
+<button onclick="decreaseText()">تصغير النص</button>
+</div>
+<header>
+<nav>
+<a href="index.html" class="logo">
+<img src="images/الشعار.jpg">
+<span>لوفينغ هومز</span>
+</a>
+<ul>
+<li><a href="index.html">الصفحة الرئيسية</a></li>
+<li><a href="rooms.html">الغرف والمرافق</a></li>
+<li><a href="spa.html">الحلاقه والمنجع</a></li>
+<li><a href="vet.html">الخدمات البيطرية</a></li>
+<li><a href="outdoor.html">الانشطه الخارجية</a></li>
+<li><a href="packages.html">الحزم المقدمة</a></li>
+<li><a href="custom.html">حزم مخصصة</a></li>
+<li><a href="Heading.html">نموذج الحجز</a></li>
+<li><a href="contact.html">الاتصال والمساعدة</a></li>
+</ul>
+</nav>
+</header>
+<section class="page-title">
+<h1>الغرف والمرافق الداخلية</h1>
+</section>
+<section class="content">
+<div class="card">
+<img src="images/غرف الكلاب.jpg">
+<div class="card-info">
+<h2>غرف مزودة بتدفئة أرضية</h2>
+<p>نظام تدفئة وتبريد مريح للكلاب.</p>
+</div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1535930891776-0c2dfb7fda1a">
+<div class="card-info">
+<h2>حظيرة اللعب الداخلية</h2>
+<p>مساحة آمنة ومجهزة للعب.</p>
+</div>
+</div>
+<div class="booking">
+<a href="Heading.html">انتقل إلى صفحة الحجز</a>
+</div>
+</section>
+<footer>
+<div class="footer-links">
+<a href="https://www.facebook.com" target="_blank">فيسبوك</a>
+<a href="https://www.instagram.com" target="_blank">إنستغرام</a>
+<a href="https://wa.me/966500000000" target="_blank">واتساب</a>
+<a href="mailto:info@lovinghomes.com">البريد</a>
+</div>
+<div>© 2026 فندق لوفينغ هومز للكلاب</div>
+</footer>
+<script>
+let size = 16;
+function increaseText(){
+if(size < 24){
+size += 2;
+document.body.style.fontSize = size + 'px';
+}
+}
+function decreaseText(){
+if(size > 12){
+size -= 2;
+document.body.style.fontSize = size + 'px';
+}
+}
+</script>
+</body>
+</html>

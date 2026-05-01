@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نموذج الحجز | لوفينغ هومز</title>
+<style>
+:root {
+--primary-color: #2c3e50;
+--secondary-color: #e67e22;
+--light-bg: #f4f7f6;
+--white: #ffffff;
+}
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+margin: 0;
+padding: 0;
+background-color: var(--light-bg);
+color: #333;
+line-height: 1.6;
+}
+/* الهيدر */
+header {
+background-color: var(--primary-color);
+padding: 15px 5%;
+position: sticky;
+top: 0;
+z-index: 1000;
+box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+nav {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+/* الشعار */
+.الشعار {
+color: var(--white);
+font-size: 22px;
+font-weight: bold;
+text-decoration: none;
+display: flex;
+align-items: center;
+}
+.الشعار img {
+height: 50px;
+margin-left: 10px;
+border-radius: 8px;
+}
+/* القائمة */
+nav ul {
+list-style: none;
+display: flex;
+margin: 0;
+padding: 0;
+flex: 1;
+justify-content: center;
+}
+nav ul li { margin: 0 15px; }
+nav ul li a {
+color: var(--white);
+text-decoration: none;
+font-size: 16px;
+}
+nav ul li a:hover {
+color: var(--secondary-color);
+}
+/* المحتوى */
+.المحتوى-الرئيسي {
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 50px 20px;
+min-height: 70vh;
+}
+/* الصندوق */
+.صندوق-النموذج {
+background: white;
+padding: 30px;
+border-radius: 15px;
+box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+width: 100%;
+max-width: 500px;
+}
+h2 {
+color: var(--primary-color);
+text-align: center;
+margin-bottom: 25px;
+}
+/* الحقول */
+.مجموعة-حقل { margin-bottom: 15px; }
+label {
+display: block;
+margin-bottom: 8px;
+font-weight: bold;
+color: #34495e;
+}
+input, select {
+width: 100%;
+padding: 12px;
+border: 1px solid #ddd;
+border-radius: 8px;
+font-size: 16px;
+}
+/* زر */
+.زر-تأكيد {
+width: 100%;
+padding: 15px;
+background-color: #27ae60;
+color: white;
+border: none;
+border-radius: 8px;
+font-size: 18px;
+cursor: pointer;
+margin-top: 10px;
+}
+.زر-تأكيد:hover {
+background-color: #219150;
+}
+/* الفوتر */
+footer {
+background-color: var(--primary-color);
+color: var(--white);
+text-align: center;
+padding: 20px 0;
+font-size: 13px;
+}
+.روابط-التواصل a {
+color: var(--white);
+text-decoration: none;
+margin: 0 8px;
+}
+@media (max-width: 768px) {
+nav ul { flex-direction: column; text-align: center; }
+nav ul li { margin: 5px 0; }
+}
+</style>
+</head>
+<body>
+<header>
+<nav>
+<a href="index.html" class="الشعار">
+<img src="images/الشعار.jpg"> لوفينغ هومز
+</a>
+<ul>
+<li><a href="index.html">الصفحة الرئيسية</a></li>
+<li><a href="rooms.html">الغرف والمرافق</a></li>
+<li><a href="spa.html">الحلاقة والمنتجع</a></li>
+<li><a href="vet.html">الخدمات البيطرية</a></li>
+<li><a href="outdoor.html">الأنشطة الخارجية</a></li>
+<li><a href="packages.html">الحزم المقدمة</a></li>
+<li><a href="custom.html">حزم مخصصة</a></li>
+<li><a href="contact.html">الاتصال والمساعدة</a></li>
+</nav>
+</header>
+<main class="المحتوى-الرئيسي">
+<div class="صندوق-النموذج">
+<h2>نموذج الحجز</h2>
+<form id="نموذج_الحجز">
+<div class="مجموعة-حقل">
+<label>الاسم</label>
+<input type="text" id="name" required>
+</div>
+<div class="مجموعة-حقل">
+<label>نوع الغرفة</label>
+<select id="roomType">
+<option>غرف مزودة بتدفئة أرضية</option>
+<option>حظيرة اللعب الداخلية</option>
+</select>
+</div>
+<div class="مجموعة-حقل">
+<label>الحلاقة</label>
+<select id="grooming">
+<option>حمام ملكي</option>
+<option>قص وتصفيف</option>
+<option>العناية بالفراء</option>
+</select>
+</div>
+<div class="مجموعة-حقل">
+<label>النشاط</label>
+<select id="activities">
+<option>اللعب الجماعي</option>
+<option>مسارات الرشاقة</option>
+<option>الاسترخاء في الطبيعة</option>
+</select>
+</div>
+<button type="submit" class="زر-تأكيد">تأكيد الحجز</button>
+</form>
+</div>
+</main>
+<footer>
+<div class="روابط-التواصل">
+<a href="https://www.facebook.com" target="_blank">فيسبوك</a> |
+<a href="https://www.instagram.com" target="_blank">إنستغرام</a> |
+<a href="https://wa.me/966500000000" target="_blank">واتساب</a> |
+<a href="mailto:info@lovinghomes.com">البريد</a>
+</div>
+<div class="حقوق">
+© 2026 فندق لوفينغ هومز للكلاب
+</div>
+</footer>
+<script>
+document.getElementById('نموذج_الحجز').addEventListener('submit', function(e){
+e.preventDefault();
+let name = document.getElementById('name').value;
+alert("تم الحجز بنجاح يا " + name + " ✔");
+});
+</script>
+</body>
+</html>

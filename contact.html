@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الاتصال والمساعدة</title>
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#eef2f3;
+color:#333;
+}
+header{
+background:#2c3e50;
+padding:12px;
+}
+nav{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+align-items:center;
+}
+.logo{
+color:#fff;
+text-decoration:none;
+display:flex;
+align-items:center;
+margin-left:10px;
+font-weight:bold;
+}
+.logo img{
+width:40px;
+margin-left:6px;
+}
+nav ul{
+list-style:none;
+display:flex;
+padding:0;
+margin:0;
+flex-wrap:wrap;
+justify-content:center;
+}
+nav li{
+margin:5px 12px;
+}
+nav a{
+color:#fff;
+text-decoration:none;
+font-size:14px;
+}
+nav a:hover{
+color:#e67e22;
+}
+h1,h2,p{
+text-align:center;
+margin:10px 0;
+}
+.hero{
+padding:30px 15px;
+background:#fff;
+}
+.container{
+max-width:900px;
+margin:20px auto;
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+justify-content:center;
+padding:0 10px;
+}
+.card{
+background:#fff;
+padding:20px;
+border-radius:8px;
+width:300px;
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+.info-item{
+display:flex;
+align-items:center;
+margin:12px 0;
+}
+.info-item span{
+margin-left:8px;
+font-size:18px;
+}
+form{
+display:flex;
+flex-direction:column;
+}
+input,textarea{
+padding:10px;
+margin:6px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+textarea{
+min-height:100px;
+resize:none;
+}
+button{
+padding:10px;
+margin-top:10px;
+border:none;
+background:#e67e22;
+color:#fff;
+cursor:pointer;
+border-radius:5px;
+}
+button:hover{
+background:#d35400;
+}
+footer{
+background:#2c3e50;
+color:#fff;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+.footer-links a{
+color:#fff;
+text-decoration:none;
+margin:0 5px;
+}
+.footer-links a:hover{
+color:#e67e22;
+}
+</style>
+</head>
+<body>
+<header>
+<nav>
+<a href="index.html" class="logo">
+<img src="images/الشعار.jpg"> لوفينغ هومز
+</a>
+<ul>
+<li><a href="index.html">الصحفة الرئيسية</a></li>
+<li><a href="rooms.html">الغرف والمرافق</a></li>
+<li><a href="spa.html">الحلاقه والمنتجع</a></li>
+<li><a href="vet.html">الخدمات البيطرية</a></li>
+<li><a href="outdoor.html">الانشطة الخارجية</a></li>
+<li><a href="packages.html">الحزم المقدمة</a></li>
+<li><a href="contact.html">الاتصال والمساعدة </a></li>
+</ul>
+</nav>
+</header>
+<section class="hero">
+<h1>تواصل معنا</h1>
+<p>نسعد دائمًا بالرد على استفساراتك ومساعدتك في أي وقت</p>
+</section>
+<section class="container">
+<div class="card">
+<h2>معلومات التواصل</h2>
+<div class="info-item">
+<span>📍</span>
+<div>لوفينغ هومز</div>
+</div>
+<div class="info-item">
+<span>📞</span>
+<div>0500000000</div>
+</div>
+<div class="info-item">
+<span>✉️</span>
+<div>info@lovinghomes.com</div>
+</div>
+</div>
+<div class="card">
+<h2>أرسل رسالة</h2>
+<form id="form">
+<input type="text" placeholder="الاسم" required>
+<input type="email" placeholder="البريد الإلكتروني" required>
+<input type="text" placeholder="عنوان الرسالة">
+<textarea placeholder="اكتب رسالتك هنا" required></textarea>
+<button type="submit">إرسال</button>
+</form>
+</div>
+</section>
+<footer>
+<div class="footer-links">
+<a href="https://www.facebook.com" target="_blank">فيسبوك</a> 
+<a href="https://www.instagram.com" target="_blank">إنستغرام</a> 
+<a href="https://wa.me/966500000000" target="_blank">واتساب</a> 
+<a href="mailto:info@lovinghomes.com">البريد</a>
+</div>
+<div>
+© 2026 لوفينغ هومز
+</div>
+</footer>
+<script>
+document.getElementById("form").addEventListener("submit",function(e){
+e.preventDefault();
+alert("تم إرسال الرسالة بنجاح ✔");
+});
+</script>
+</body>
+</html>
